@@ -1,13 +1,24 @@
-import { Button, ButtonGroup } from "@chakra-ui/react";
+import { Grid, GridItem } from "@chakra-ui/react";
 
 function App() {
   return (
-    <>
-      <ButtonGroup variant="outline">
-        <Button colorScheme="blue">Save</Button>
-        <Button colorScheme="red">Delete</Button>
-      </ButtonGroup>
-    </>
+    <Grid
+      templateAreas={{
+        base: `"nav" "main"`,
+        lg: `"nav nav" "main aside"`,
+      }}
+    >
+      <GridItem area={"nav"} bg="coral">
+        Nav
+      </GridItem>
+      <GridItem area={"aside"} bg="gold" hideBelow="lg">
+        Aside
+      </GridItem>
+      <GridItem area={"main"} bg="lightblue">
+        Main
+      </GridItem>
+    </Grid>
   );
 }
+
 export default App;
