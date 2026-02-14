@@ -9,7 +9,7 @@ function App() {
         lg: `"nav nav" "main aside"`,
       }}
     >
-      <GridItem area={"nav"} bg="coral">
+      <GridItem area={"nav"}>
         <NavBar />
       </GridItem>
       <GridItem area={"aside"} bg="gold" hideBelow="lg">
